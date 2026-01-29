@@ -1,6 +1,0 @@
-# Providers directory
-.terraform
-
-# Terraform state file
-terraform.tfstate
-terraform.tfstate.backup
